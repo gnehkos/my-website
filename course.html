@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uni</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double+Ink:wght@100..900&family=Bree+Serif&family=Momo+Signature&family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+<script src="https://kit.fontawesome.com/78fe47c082.js" crossorigin="anonymous"></script>
+
+</head>
+<body>
+    <section class="sub-header">
+        <nav>
+            <a href="index.html"><img src = "img/logo.png"></a>
+            <div class="nav-links" id="navLinks">
+                <i class="fa fa-times"onclick="hideMenu()"> </i>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="course.html">Course</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>
+
+<!-- -------course---------- -->
+        <h1>Our Courses</h1>
+    </section>
+
+     <section class="course">
+        <h1>Courses We Offer</h1>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Laborum culpa inventore at nobis aliquam, odio magni, dicta architecto adipisci placeat quis officia ea quia repellat voluptate animi! Sequi, autem cupiditate?</p>
+
+        <div class="row">
+            
+            <div class="course-col">
+                <h3>Intermediate</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Soluta deserunt asperiores architecto, non hic neque cum nobis magnam sint distinctio minima ducimus suscipit tempore nemo nulla earum laudantium dolor? At.</p>
+            </div>
+
+            <div class="course-col">
+                <h3>Degree</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Soluta deserunt asperiores architecto, non hic neque cum nobis magnam sint distinctio minima ducimus suscipit tempore nemo nulla earum laudantium dolor? At.</p>
+            </div>
+
+            <div class="course-col">
+                <h3>Post Graduate</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Soluta deserunt asperiores architecto, non hic neque cum nobis magnam sint distinctio minima ducimus suscipit tempore nemo nulla earum laudantium dolor? At.</p>
+            </div>
+
+        </div>
+
+        
+    <section class="facilities">
+        <h1>Our facilities</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis doloribus repellat autem, velit dolor exercitationem tempora sit corrupti impedit, amet voluptatem asperiores. Temporibus quisquam quod, nemo neque ipsam in eos?</p>
+
+        <div class="row">
+            
+            <div class="facilities-col">
+                <img src="img/library.png">
+                <h3>World Class Library</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Incidunt, eius! Impedit labore odit quidem voluptatibus a deleniti, minima cum velit, explicabo sit, totam non fugit facilis corporis quod eum possimus.</p>
+            </div>
+
+            <div class="facilities-col">
+                <img src="img/basketball.png">
+                <h3>Largest Playground<h3>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Consectetur ullam architecto omnis laborum id repellat eligendi unde, aspernatur et, exercitationem magnam quos veniam provident at? Minus quos ad consectetur voluptatum.</p>
+            </div>
+
+            <div class="facilities-col">
+                <img src="img/cafeteria.png">
+                <h3>Tasty and Healthy Foods</h3>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Deserunt nobis quasi repudiandae dolore est reprehenderit nemo minus rerum veritatis rem fuga reiciendis excepturi distinctio molestias ex aut ut, harum hic.</p>
+            </div>
+
+
+        </div>
+    </section>
+    
+
+    <!-- -------footer------- -->
+
+    <section class="footer">
+        <h4>About Us</h4>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Eveniet modi suscipit ipsum nulla perspiciatis, enim, quas dolore voluptates quod voluptas neque molestiae quisquam molestias eum fuga deleniti sapiente reprehenderit optio.</p>
+        <div class="icons">
+            <i class="fa fa-solid fa-facebook"></i>
+            <i class="fa fa-solid fa-twitter"></i>
+            <i class="fa fa-solid fa-instagram"></i>
+            <i class="fa fa-solid fa-linkedin"></i>
+        </div>
+        <p>Made with <i class="fa fa-solid fa-heart-o"></i> by Easy Tutorials</p>
+    </section>
+
+
+
+
+    <!-- ----script---- -->
+    <script>
+        var navLinks=document.getElementById("navLinks");
+
+        function showMenu(){
+            navLinks.style.right = "0";
+        }
+        
+        function hideMenu(){
+            navLinks.style.right = "-700px";
+        }
+    </script>
+
+</body>
+</html>
